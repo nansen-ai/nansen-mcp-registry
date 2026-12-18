@@ -1,5 +1,7 @@
 # Nansen MCP Registry
 
+[![Nansen MCP connector](https://glama.ai/mcp/connectors/io.github.nansen-ai/nansen-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.nansen-ai/nansen-mcp)
+
 This repository contains the registry metadata for Nansen's Model Context Protocol (MCP) server.
 
 ## MCP Server Details
